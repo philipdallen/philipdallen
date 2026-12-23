@@ -1,8 +1,10 @@
 # Philip Allen
 
-I am a technical project manager and a trained classical musician. I run an independent research program on representation: how ideas get encoded so that machines and people can both work with them. In plain terms, it asks one question in several materials: what form does an idea need to be in before someone, or something, can actually use it?
+Technical Project Manager in AI workflow design, evaluation, and automation. Six years of B2B SaaS implementation, systems integration, and technical project management across RegTech, FinTech, and LibTech; now in public health (NY State Donate Life Registry).
 
-The program has three fronts. Maith builds machine-usable versions of formal mathematics. Ephapse reads the internal representations inside open-weight AI models. Idea Garden preserves human-legible representations: a capture-and-curation system for ideas. Rubato applies the same program to music, as an AI-native music format. PleaNP is formal-mathematics infrastructure alongside Maith, and HuB is the dashboard over all of it.
+I am also a trained classical musician. I run an independent research program on representation: how ideas get encoded so that machines and people can both work with them. In plain terms, it asks one question in several materials: what form does an idea need to be in before someone, or something, can actually use it?
+
+The program has three fronts. Maith builds machine-usable versions of formal mathematics. Ephapse reads the internal representations inside open-weight AI models. Idea Garden preserves human-legible representations: a capture-and-curation system for ideas. Rubato applies the same program to music: a music technology system, a voice-conducting console that uses the voice instead of the hand. PleaNP is formal-mathematics infrastructure alongside Maith, and HuB is the dashboard over all of it.
 
 I direct the work; AI agents do most of the implementation; I specify, review, and verify. The discipline is the point: control tests that prove a detector works before its results are believed, failure tests written down in advance, append-only decision logs, and negative results kept on the record.
 
@@ -28,7 +30,7 @@ Looks inside open-weight AI models for an accident: two unrelated inputs switchi
 
 ### [rubato](https://github.com/philipdallen/rubato)
 
-An executable, AI-native music format: the score, plus a written brief for how it should be played, plus a plain-text record of who owns the rights. Format-first: musical decisions live in the specification, not in the tools. The sample library is served from a live CDN; no commercial sample library has been attained yet, and the log discloses that too.
+A music technology system: a voice-conducting console that uses the voice instead of the hand. Under it sits an executable, AI-native music format: the score, plus a written brief for how it should be played, plus a plain-text record of who owns the rights. Format-first: musical decisions live in the specification, not in the tools. The sample library is served from a live CDN; no commercial sample library has been attained yet, and the log discloses that too.
 
 ### [HuB](https://github.com/philipdallen/HuB)
 
@@ -51,4 +53,4 @@ These repositories are private. Each claim below is dated; I open the repos to s
 
 ---
 
-Open to music technology and systems/integration roles, research collaborations, and fellowships. Private repos open on request.
+Open to AI program/delivery, implementation, business systems analysis, and AI enablement / AI workflow engineering roles scoped to workflow design, evaluation, integration, and human-in-the-loop controls, not production software engineering. Also open to music technology roles, research collaborations, and fellowships. Private repos open on request.
