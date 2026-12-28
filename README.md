@@ -1,6 +1,6 @@
 # Philip Allen — evidence index
 
-**Technical program & delivery-operations leader working AI-first** — AI workflow design, evaluation, and
+**Technical program & delivery-operations practitioner working AI-first** — AI workflow design, evaluation, and
 automation over six years of B2B SaaS delivery (RegTech, FinTech, LibTech), now public health at the NY
 State Donate Life Registry. I build and operate the controls that make agent-produced work trustworthy.
 
